@@ -1,0 +1,4 @@
+pandas==3.0.1
+matplotlib==3.11.2
+ipykernel==7.4.0
+matplotlib-inline==0.2.2

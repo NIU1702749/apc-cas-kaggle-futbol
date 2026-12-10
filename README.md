@@ -18,6 +18,12 @@ La jornada oficial determina los tramos 11–20, 21–30 y 31–38. Para calcula
 
 Reservar 2015/16 para la evaluación final y usar las siete temporadas anteriores para desarrollo, validando siempre sobre fechas posteriores a las de entrenamiento. Comparar cuatro familias de modelos con y sin racha en los mismos partidos. Informar del cambio en porcentaje de aciertos, en puntos porcentuales, tanto globalmente como por tramo. Los identificadores y la etiqueta no entran como predictores.
 
+## Cuaderno de exploración
+
+Coloca la base en `data/database.sqlite`. Desde esta carpeta, instala las dependencias con `python -m pip install -r requirements.txt` y abre `01_exploracion.ipynb` en Jupyter o VS Code con el mismo intérprete. Ejecuta las celdas en orden. El cuaderno produce `desarrollo.csv` con 1.960 partidos y cuatro variables de puntos. Las filas están ordenadas por fecha. El proceso de preparación y exploración es determinista.
+
+En las seis temporadas de validación la referencia mayoritaria acierta el 49,2 %. Para los locales, la diferencia absoluta media entre la racha y la media acumulada aumenta de 0,34 a 0,42 puntos por partido entre el primer tramo y el último. La comparación de modelos medirá si esto mejora la predicción.
+
 ## Uso de IA
 
-Se ha usado Codex para concretar la pregunta, redactar el protocolo inicial y generar y ejecutar el script de preparación de datos.
+Se ha usado Codex para concretar la pregunta, redactar el protocolo y preparar, ejecutar y revisar el script de datos y el cuaderno exploratorio.
