@@ -24,6 +24,12 @@ Coloca la base en `data/database.sqlite`. Desde esta carpeta, instala las depend
 
 En las seis temporadas de validación la referencia mayoritaria acierta el 49,2 %. Para los locales, la diferencia absoluta media entre la racha y la media acumulada aumenta de 0,34 a 0,42 puntos por partido entre el primer tramo y el último. La comparación de modelos medirá si esto mejora la predicción.
 
+## Para empezar la comparación
+
+El archivo `desarrollo.csv` incluido en el repositorio contiene solo los partidos elegibles de 2008/09 a 2014/15. El cuaderno lo regenera desde SQLite. Leer `resultado` como categoría de tres clases. Utilizar como predictores iniciales `media_local` y `media_visitante`; en la segunda versión añadir `racha_local` y `racha_visitante`. Mantener la misma familia de modelo y los mismos partidos al comparar las dos versiones.
+
+La media de temporada y la racha favorecen a equipos distintos en el 16,0 %, 23,3 % y 28,0 % de los encuentros de cada tramo, respectivamente. El cuaderno indica los denominadores y los límites de esta observación.
+
 ## Uso de IA
 
 Se ha usado Codex para concretar la pregunta, redactar el protocolo y preparar, ejecutar y revisar el script de datos y el cuaderno exploratorio.
