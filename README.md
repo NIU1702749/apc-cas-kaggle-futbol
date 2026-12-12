@@ -45,4 +45,4 @@ En 2015/16 la racha corrigió dos errores y estropeó cuatro aciertos. El cuader
 
 ## Uso de IA
 
-Usamos Codex como herramienta complementaria para agilizar el trabajo. Nos ayudó a concretar la pregunta y a redactar, ejecutar y revisar código de preparación de datos, exploración y evaluación. También lo usamos para revisar la documentación y explicar los resultados a partir de las salidas de los cuadernos.
+Usamos Codex como herramienta complementaria para agilizar el trabajo. Nos ayudó a revisar y optimizar código de preparación de datos, exploración y evaluación.
