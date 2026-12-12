@@ -1,6 +1,11 @@
 # ¿Cuánto cambia el acierto del 1X2 al añadir la racha?
 
-Estudiamos la primera división española con [European Soccer Database](https://www.kaggle.com/datasets/hugomathien/soccer). Comparamos los puntos por partido acumulados por cada equipo en la temporada con un segundo modelo que recibe además sus puntos por partido de los últimos cinco encuentros.
+Estudiamos si añadir los **puntos por partido de los últimos cinco encuentros** a la media de temporada de cada equipo ayuda a predecir el **1X2** (victoria local, empate o victoria visitante) en la primera división española, y si la aportación cambia según el tramo de jornadas. Usamos [European Soccer Database](https://www.kaggle.com/datasets/hugomathien/soccer).
+
+**Resultado principal.** En validación, la mejor variante fue la regresión logística sin racha, con un **55,7 %** de acierto frente al **49,2 %** de la referencia. En los 280 partidos de evaluación de 2015/16, añadir la racha redujo el acierto del **55,0 % al 54,3 %**, sin una mejora consistente por tramo.
+
+- [Exploración y preparación de los datos](01_exploracion.ipynb)
+- [Comparación de modelos, análisis de errores y conclusiones](02_modelos.ipynb)
 
 ## Preparación
 
@@ -22,7 +27,7 @@ Reservar 2015/16 para la evaluación final y usar las siete temporadas anteriore
 
 Coloca la base en `data/database.sqlite`. Desde esta carpeta, instala las dependencias con `python -m pip install -r requirements.txt` y abre `01_exploracion.ipynb` en Jupyter o VS Code con el mismo intérprete. Ejecuta las celdas en orden. El cuaderno produce `desarrollo.csv` con 1.960 partidos y cuatro variables de puntos. Las filas están ordenadas por fecha. El proceso de preparación y exploración es determinista.
 
-En las seis temporadas de validación la referencia mayoritaria acierta el 49,2 %. Para los locales, la diferencia absoluta media entre la racha y la media acumulada aumenta de 0,34 a 0,42 puntos por partido entre el primer tramo y el último. La comparación de modelos medirá si esto mejora la predicción.
+Para los locales, la diferencia absoluta media entre la racha y la media acumulada aumenta de 0,34 a 0,42 puntos por partido entre el primer tramo y el último.
 
 ## Para empezar la comparación
 
@@ -36,7 +41,7 @@ Abre `02_modelos.ipynb` desde la raíz y ejecuta sus celdas con las dependencias
 
 La búsqueda de ajustes y la evaluación por tramos de los cuatro modelos usan solo desarrollo. Para 2015/16 se reproduce la comparación logística con los ajustes de la primera versión, que ya había mostrado el test. Esta evaluación se interpreta como retrospectiva.
 
-En validación, la logística sin racha fue la mejor variante con 55,71 % de acierto frente al 49,23 % de la referencia. En 2015/16 pasó de 55,0 % sin racha a 54,3 % con racha. La racha corrigió dos errores y estropeó cuatro aciertos. El cuaderno incluye resultados por jornada, matrices de confusión y dos ejemplos de partidos.
+En 2015/16 la racha corrigió dos errores y estropeó cuatro aciertos. El cuaderno incluye resultados por jornada, matrices de confusión y dos ejemplos de partidos.
 
 ## Uso de IA
 
