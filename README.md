@@ -14,7 +14,7 @@ El resultado contiene 2.240 encuentros de las temporadas 2008/09 a 2015/16. Cada
 
 La jornada oficial determina los tramos 11–20, 21–30 y 31–38. Para calcular el historial se usa la fecha real del encuentro, incluidos los resultados de las primeras jornadas. Se reinicia el historial cada temporada y se exige un mínimo de cinco partidos anteriores por equipo. Los resultados del mismo día se incorporan después de generar todas las predicciones de esa fecha.
 
-## Protocolo propuesto
+## Protocolo de evaluación
 
 Reservar 2015/16 para la evaluación final y usar las siete temporadas anteriores para desarrollo, validando siempre sobre fechas posteriores a las de entrenamiento. Comparar cuatro familias de modelos con y sin racha en los mismos partidos. Informar del cambio en porcentaje de aciertos, en puntos porcentuales, tanto globalmente como por tramo. Los identificadores y la etiqueta no entran como predictores.
 
@@ -30,6 +30,14 @@ El archivo `desarrollo.csv` incluido en el repositorio contiene solo los partido
 
 La media de temporada y la racha favorecen a equipos distintos en el 16,0 %, 23,3 % y 28,0 % de los encuentros de cada tramo, respectivamente. El cuaderno indica los denominadores y los límites de esta observación.
 
+## Cuaderno de modelos y resultados
+
+Abre `02_modelos.ipynb` desde la raíz y ejecuta sus celdas con las dependencias de `requirements.txt`. Usa `desarrollo.csv` y `esp_matches_1516.csv`, que pueden regenerarse desde SQLite con `preparar.py` y separarse por la columna `temporada`. El cuaderno produce `predicciones_validacion.csv` con los pronósticos por partido. Los modelos estocásticos usan la semilla 0.
+
+La búsqueda de ajustes y la evaluación por tramos de los cuatro modelos usan solo desarrollo. Para 2015/16 se reproduce la comparación logística con los ajustes de la primera versión, que ya había mostrado el test. Esta evaluación se interpreta como retrospectiva.
+
+En validación, la logística sin racha fue la mejor variante con 55,71 % de acierto frente al 49,23 % de la referencia. En 2015/16 pasó de 55,0 % sin racha a 54,3 % con racha. La racha corrigió dos errores y estropeó cuatro aciertos. El cuaderno incluye resultados por jornada, matrices de confusión y dos ejemplos de partidos.
+
 ## Uso de IA
 
-Se ha usado Codex para concretar la pregunta, redactar el protocolo y preparar, ejecutar y revisar el script de datos y el cuaderno exploratorio.
+Se ha usado Codex para concretar la pregunta, redactar el protocolo y preparar, ejecutar y revisar el script de datos, el cuaderno exploratorio y la revisión reproducible de los modelos y sus resultados.
