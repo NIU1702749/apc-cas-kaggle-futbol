@@ -45,4 +45,4 @@ En 2015/16 la racha corrigió dos errores y estropeó cuatro aciertos. El cuader
 
 ## Uso de IA
 
-Se ha usado Codex para concretar la pregunta, redactar el protocolo y preparar, ejecutar y revisar el script de datos, el cuaderno exploratorio y la revisión reproducible de los modelos y sus resultados.
+Usamos Codex como herramienta complementaria para agilizar el trabajo. Nos ayudó a concretar la pregunta y a redactar, ejecutar y revisar código de preparación de datos, exploración y evaluación. También lo usamos para revisar la documentación y explicar los resultados a partir de las salidas de los cuadernos.
